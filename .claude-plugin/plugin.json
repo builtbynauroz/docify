@@ -1,0 +1,20 @@
+{
+  "name": "docify",
+  "version": "3.1.1",
+  "displayName": "docify",
+  "description": "A documentation standard for AI coding agents: /docify audits a repo's docs against a 20-point standard, then builds or upgrades CLAUDE.md, refs, flows and memory files so Claude finds the right file without searching.",
+  "author": {
+    "name": "builtbynauroz",
+    "url": "https://builtbynauroz.tech"
+  },
+  "homepage": "https://github.com/builtbynauroz/docify",
+  "repository": "https://github.com/builtbynauroz/docify",
+  "license": "MIT",
+  "keywords": [
+    "documentation",
+    "claude-md",
+    "skill",
+    "architecture",
+    "flows"
+  ]
+}

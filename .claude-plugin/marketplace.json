@@ -1,0 +1,16 @@
+{
+  "name": "docify",
+  "owner": {
+    "name": "builtbynauroz"
+  },
+  "metadata": {
+    "description": "docify's Claude Code plugin: a documentation standard for AI coding agents."
+  },
+  "plugins": [
+    {
+      "name": "docify",
+      "source": "./",
+      "description": "Audit, build or upgrade a repo's CLAUDE.md, refs, flows and memory files against a 20-point standard."
+    }
+  ]
+}
