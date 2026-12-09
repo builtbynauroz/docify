@@ -16,12 +16,13 @@ It works in any stack and in monorepos. It checks its own result against the sta
 
 ## Install
 
-In Claude Code:
+In Claude Code, at the prompt:
 
 ```
-claude plugin marketplace add builtbynauroz/docify
-claude plugin install docify@docify
+/plugin install docify --marketplace builtbynauroz/docify
 ```
+
+Answer `y` to add the marketplace, then pick a scope. From a shell, the same is `claude plugin install docify --marketplace builtbynauroz/docify`. In the desktop app: click + next to the prompt box, then Plugins, Add marketplace with `builtbynauroz/docify`, then Add plugin.
 
 Then run `/docify` in a project.
 
